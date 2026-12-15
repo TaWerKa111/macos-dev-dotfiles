@@ -1,0 +1,35 @@
+# IDE
+.vscode
+.env
+.idea
+
+# python
+.venv*
+.pytest_cache
+__pycache__
+poetry.lock
+*egg-info
+
+.DS_Store
+
+.python-version
+.backup*
+
+uv.lock*
+
+mc/build*
+dist*
+build/lib* 
+
+*CLAUDE*
+.github/agents/*
+.github/prompts/*
+.specify*
+*AGENTS*
+
+
+# Agent local config
+.claude
+.codex
+
+tmp/

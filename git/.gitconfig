@@ -1,0 +1,41 @@
+# Copy or install to ~/.gitconfig and set your own [user] identity:
+#   git config --global user.name "Your Name"
+#   git config --global user.email "you@example.com"
+#
+# Optional per-directory identity override:
+# [includeIf "gitdir:~/work/"]
+# 	path = ~/.gitconfig-work
+
+[core]
+	excludesFile = ~/.gitignore
+	pager = delta
+	editor = nvim
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+[merge]
+	conflictstyle = zdiff3
+[init]
+	defaultBranch = main
+[fetch]
+	prune = true
+[push]
+	autoSetupRemote = true
+[rerere]
+	enabled = true
+[diff]
+	algorithm = histogram
+[color]
+	ui = auto
+[alias]
+	dft = !GIT_EXTERNAL_DIFF=difft git diff
+	dlog = !GIT_EXTERNAL_DIFF=difft git log -p --ext-diff
+	dshow = !GIT_EXTERNAL_DIFF=difft git show
+[difftool "difftastic"]
+	cmd = difft "$LOCAL" "$REMOTE"
