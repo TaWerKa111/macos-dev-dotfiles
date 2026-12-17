@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>macos-dev-dotfiles — Modern Apple Silicon Terminal &amp; Neovim Setup</title>
+  <meta name="description" content="Clean macOS Apple Silicon developer dotfiles: Brewfile, Ghostty, Zsh with fzf git-worktree picker, Git with delta and difftastic, Atuin history, and modular Neovim." />
+  <link rel="canonical" href="https://tawerka111.github.io/macos-dev-dotfiles/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="macos-dev-dotfiles — Modern Apple Silicon Terminal Setup" />
+  <meta property="og:description" content="Brewfile, Ghostty, Zsh + fzf git-worktree picker, Git delta + difftastic, Atuin &amp; modular Neovim." />
+  <meta property="og:url" content="https://tawerka111.github.io/macos-dev-dotfiles/" />
+  <meta name="twitter:card" content="summary" />
+  <style>
+    :root { --bg:#0b0f17; --card:#161b22; --border:rgba(240,246,252,.12); --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:860px; margin:0 auto; padding:48px 20px 64px; }
+    .badge { display:inline-block; font-size:12px; font-weight:600; color:var(--green); background:rgba(63,185,80,.14); border:1px solid rgba(63,185,80,.35); padding:3px 10px; border-radius:999px; margin-bottom:14px; }
+    h1 { font-size:clamp(28px,5vw,42px); line-height:1.15; margin:0 0 14px; letter-spacing:-.02em; }
+    .lead { font-size:18px; color:var(--muted); margin:0 0 26px; max-width:680px; }
+    .cta { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:32px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:9px; font-weight:600; text-decoration:none; font-size:14px; }
+    .btn-primary { background:var(--accent); color:#0b0f17; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-bottom:32px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+    .card h3 { margin:0 0 6px; font-size:15px; }
+    .card p { margin:0; color:var(--muted); font-size:13.5px; }
+    pre { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px 16px; overflow-x:auto; font-size:13px; color:#c9d1d9; }
+    footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">macOS Apple Silicon • Ghostty • Zsh • Neovim</span>
+    <h1>Modern macOS developer dotfiles.</h1>
+    <p class="lead">Fast, reproducible terminal environment for Apple Silicon: Brewfile, Ghostty, Zsh with an fzf git-worktree picker, Git with delta + difftastic, Atuin shell history, and modular Neovim.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/TaWerKa111/macos-dev-dotfiles">Browse on GitHub</a>
+    </div>
+    <section class="grid">
+      <div class="card"><h3>Ghostty + Zsh</h3><p>GPU-accelerated terminal paired with a fast Zsh config and interactive fzf git-worktree switcher.</p></div>
+      <div class="card"><h3>Delta + Difftastic</h3><p>Syntax-highlighted and structural diffs out of the box for cleaner git reviews.</p></div>
+      <div class="card"><h3>Atuin + Modular Neovim</h3><p>Searchable shell history and clean, easy-to-maintain Neovim modules.</p></div>
+    </section>
+    <h2>Install</h2>
+    <pre><code>git clone https://github.com/TaWerKa111/macos-dev-dotfiles.git
+cd macos-dev-dotfiles
+./install.sh</code></pre>
+    <footer>
+      <span>Open-source under MIT License.</span>
+      <span><a href="https://github.com/TaWerKa111/macos-dev-dotfiles">GitHub</a> · <a href="https://github.com/TaWerKa111">More projects</a></span>
+    </footer>
+  </main>
+</body>
+</html>
