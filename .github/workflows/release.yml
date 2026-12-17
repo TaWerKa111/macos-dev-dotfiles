@@ -1,0 +1,41 @@
+name: Release macos-dev-dotfiles
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v0.1.0)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate install script
+        run: bash -n install.sh
+
+      - name: Package release archive
+        run: |
+          TAG="${{ inputs.tag || github.ref_name }}"
+          mkdir -p dist
+          tar --exclude=".git" --exclude=".github" --exclude="dist" -czf "dist/macos-dev-dotfiles-${TAG}.tar.gz" .
+          (cd dist && shasum -a 256 "macos-dev-dotfiles-${TAG}.tar.gz" > SHA256SUMS.txt)
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ inputs.tag || github.ref_name }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "dist/macos-dev-dotfiles-${TAG}.tar.gz" dist/SHA256SUMS.txt --clobber
+          else
+            gh release create "$TAG" "dist/macos-dev-dotfiles-${TAG}.tar.gz" dist/SHA256SUMS.txt               --title "macos-dev-dotfiles $TAG"               --generate-notes
+          fi
