@@ -2,7 +2,7 @@
 
 Современная разработческая среда для **macOS (Apple Silicon)**: `Brewfile`, `Ghostty`, `Zsh` + `Powerlevel10k` + `fzf` worktree switcher, `Git` (`delta` + `difftastic`), `Atuin` и модульный `Neovim` (`lazy.nvim`).
 
-> Clean, opinionated macOS developer starter kit — zero hardcoded usernames, tokens, or emails. Pairs well with **[handy-ru-mlx](https://github.com/TaWerKa111/handy-ru-mlx)** for 100% local Russian/English voice dictation on Apple Silicon.
+> Clean, opinionated macOS developer starter kit — zero hardcoded usernames, tokens, or emails. Pairs well with **[handy-ru-mlx](https://github.com/dadg-tech/handy-ru-mlx)** for 100% local Russian/English voice dictation on Apple Silicon.
 
 ## Что внутри
 
@@ -39,7 +39,7 @@ git config --global user.email "you@example.com"
 
 ## См. также
 
-- **[handy-ru-mlx](https://github.com/TaWerKa111/handy-ru-mlx)** — локальный голосовой ввод (Handy + GigaAM v2 + Qwen3-4B MLX + словарь IT-терминов для разработчиков).
+- **[handy-ru-mlx](https://github.com/dadg-tech/handy-ru-mlx)** — локальный голосовой ввод (Handy + GigaAM v2 + Qwen3-4B MLX + словарь IT-терминов для разработчиков).
 
 ## Лицензия
 
